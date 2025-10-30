@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GK Memorial School</title>
+  <style>
+    :root{--blue:#0b66c3;--dark:#053a73;--muted:#f4f7fb}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--muted);color:#1a2b3a}
+
+    /* Header */
+    .topbar{background:linear-gradient(90deg,var(--blue),var(--dark));color:#fff;padding:10px 18px;display:flex;justify-content:space-between;align-items:center}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{height:64px;width:64px;object-fit:contain;border-radius:8px;background:#fff;padding:6px}
+    .brand .title{line-height:1}
+    .brand h1{font-size:20px;margin:0}
+    .brand p{margin:0;font-size:13px;opacity:0.95}
+
+    .contact{font-size:13px;text-align:right}
+    .contact a{color:#fff;text-decoration:none;display:block}
+
+    /* Navigation */
+    nav{background:#fff;box-shadow:0 2px 6px rgba(10,30,60,0.06)}
+    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px}
+    .menu{display:flex;gap:14px}
+    .menu a{color:var(--dark);text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:600}
+    .menu a:hover{background:rgba(11,102,195,0.08)}
+
+    /* Hero / Slider */
+    .hero{max-width:1100px;margin:18px auto;padding:18px;background:#fff;border-radius:10px;overflow:hidden}
+    .slider{position:relative;border-radius:8px;overflow:hidden}
+    .slides{display:flex;transition:transform 0.6s ease}
+    .slide{min-width:100%;padding:40px 30px;display:flex;align-items:center;gap:20px}
+    .slide .left{flex:1}
+    .slide h2{color:var(--dark);margin:0 0 8px;font-size:22px}
+    .slide p{margin:0;font-size:16px;color:#334155}
+    .slide .cta{margin-top:12px;display:inline-block;padding:10px 14px;background:var(--blue);color:#fff;border-radius:8px;text-decoration:none}
+    .slider .dots{position:absolute;left:50%;transform:translateX(-50%);bottom:12px;display:flex;gap:8px}
+    .dot{width:10px;height:10px;border-radius:50%;background:rgba(0,0,0,0.15);cursor:pointer}
+    .dot.active{background:var(--blue)}
+
+    /* Main sections */
+    .grid{max-width:1100px;margin:18px auto;display:grid;grid-template-columns:1fr 320px;gap:18px;padding:0 6px}
+    .card{background:#fff;padding:18px;border-radius:10px}
+    .card h3{margin-top:0}
+
+    .principal{display:flex;gap:14px;align-items:center}
+    .principal img{width:84px;height:84px;border-radius:8px;object-fit:cover}
+
+    .info-list{list-style:none;padding:0;margin:12px 0 0}
+    .info-list li{padding:6px 0;border-bottom:1px dashed #eef3fb;font-size:14px}
+
+    /* Footer */
+    footer{margin-top:22px;padding:18px;background:linear-gradient(90deg,var(--dark),var(--blue));color:#fff;text-align:center;border-radius:8px;margin:18px}
+
+    /* Responsive */
+    @media(max-width:840px){
+      .grid{grid-template-columns:1fr;}
+      .brand img{height:52px;width:52px}
+      .contact{display:none}
+      .topbar{padding:10px}
+    }
+  </style>
+</head>
+<body>
+  <!-- Top header with logo & contact -->
+  <header>
+    <div class="topbar">
+      <div class="brand">
+        <!-- logo file stored in conversation assets -->
+        <img src="/mnt/data/3cb7b55f-5a67-415d-9028-42f8dfcb1f72.png" alt="GK Memorial School logo" />
+        <div>
+          <h1>GK Memorial School</h1>
+          <p style="font-style:italic;font-size:13px;">Realize your potential</p>
+        </div>
+      </div>
+      <div class="contact">
+        <div><strong>Phone:</strong> +91 8235 780 210 | +91 9717 178 452</div>
+        <div><strong>Email:</strong> <a href="mailto:principal@gkmschool.in">principal@gkmschool.in</a></div>
+        <div style="font-size:12px;margin-top:6px">Motihari, Bihar</div>
+      </div>
+    </div>
+
+    <nav>
+      <div class="nav-inner">
+        <div style="font-weight:700;color:var(--dark)">GK Memorial School</div>
+        <div class="menu">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#academics">Academics</a>
+          <a href="#facilities">Facilities</a>
+          <a href="#admissions">Admissions</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero / Slider -->
+  <main>
+    <section class="hero" id="home">
+      <div class="slider" aria-label="Welcome Slider">
+        <div class="slides" id="slides">
+          <div class="slide" style="background:linear-gradient(90deg, #f7fbff, #ffffff);">
+            <div class="left">
+              <h2>Welcome to GK Memorial School – A Place to Learn and Grow</h2>
+              <p>We nurture curiosity, character and creativity — helping every student realize their potential.</p>
+              <a class="cta" href="#admissions">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="slide" style="background:linear-gradient(90deg,#f0f7ff,#ffffff);">
+            <div class="left">
+              <h2>Quality Education for a Better Future</h2>
+              <p>Committed to academic excellence & holistic development through experienced faculty and modern classrooms.</p>
+              <a class="cta" href="#academics">Our Programs</a>
+            </div>
+          </div>
+
+          <div class="slide" style="background:linear-gradient(90deg,#eef8ff,#ffffff);">
+            <div class="left">
+              <h2>Building Bright Minds for Tomorrow</h2>
+              <p>We focus on foundational skills, critical thinking and values that last a lifetime.</p>
+              <a class="cta" href="#about">Learn More</a>
+            </div>
+          </div>
+
+          <div class="slide" style="background:linear-gradient(90deg,#f8fbff,#ffffff);">
+            <div class="left">
+              <h2>Shaping Future Through Excellence</h2>
+              <p>Join our community — where discipline, learning and compassion go hand in hand.</p>
+              <a class="cta" href="#contact">Contact Us</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dots" id="dots" role="tablist" aria-label="Slide dots"></div>
+      </div>
+    </section>
+
+    <!-- Main two-column area -->
+    <div class="grid">
+      <div>
+        <div class="card" id="about">
+          <h3>About GK Memorial School</h3>
+          <p>Located in Motihari, Bihar, GK Memorial School is dedicated to providing high-quality education and a nurturing environment for students to grow academically and personally.</p>
+          <ul class="info-list">
+            <li><strong>Established:</strong> —</li>
+            <li><strong>Grades:</strong> Nursery to 12</li>
+            <li><strong>Medium:</strong> English (Primary), Hindi (Regional)</li>
+            <li><strong>Special Programs:</strong> Sports, Arts, Computer Lab</li>
+          </ul>
+        </div>
+
+        <div class="card" id="academics" style="margin-top:14px">
+          <h3>Academics</h3>
+          <p>Our curriculum emphasizes conceptual understanding, interactive learning and regular assessments to track student progress.</p>
+          <h4>Key features</h4>
+          <ul class="info-list">
+            <li>Experienced & caring teachers</li>
+            <li>Smart classrooms & library</li>
+            <li>Regular parent-teacher meetings</li>
+          </ul>
+        </div>
+
+        <div class="card" id="facilities" style="margin-top:14px">
+          <h3>Facilities</h3>
+          <ul class="info-list">
+            <li>Playground & Sports Area</li>
+            <li>Computer & Science Labs</li>
+            <li>School Bus Facility</li>
+            <li>Safety & CCTV</li>
+          </ul>
+        </div>
+
+        <div class="card" id="admissions" style="margin-top:14px">
+          <h3>Admissions</h3>
+          <p>Admissions for the academic session are open. Please contact the office for application forms and details.</p>
+          <p><a href="mailto:principal@gkmschool.in">Email the Principal</a> or call <strong>+91 8235 780 210</strong>.</p>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Principal's Message</h3>
+          <div class="principal">
+            <img src="/mnt/data/3cb7b55f-5a67-415d-9028-42f8dfcb1f72.png" alt="Dr. Abraham George" />
+            <div>
+              <p style="margin:0 0 8px"><strong>Dr. Abraham George</strong><br/><em>Principal</em></p>
+              <p style="margin:0;font-size:14px;color:#3d4b5a">"Welcome to GK Memorial School. We are committed to helping each student realize their potential through compassionate teaching and a strong academic foundation."</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Quick Info</h3>
+          <ul class="info-list">
+            <li><strong>Address:</strong> Motihari, Bihar</li>
+            <li><strong>Phone:</strong> +91 8235 780 210</li>
+            <li><strong>Email:</strong> principal@gkmschool.in</li>
+            <li><strong>Motto:</strong> Realize your potential</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Latest News</h3>
+          <ul style="margin:0;padding-left:18px">
+            <li>Admissions open for 2025–26</li>
+            <li>Annual Sports Day - Date TBA</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="contact">
+    <div style="max-width:1100px;margin:0 auto;padding:6px;color:#fff">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center">
+        <div>© <strong>GK Memorial School</strong> — Motihari, Bihar</div>
+        <div>Phone: +91 8235 780 210 | Email: <a href="mailto:principal@gkmschool.in" style="color:#fff;text-decoration:underline">principal@gkmschool.in</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple slider script
+    (function(){
+      const slidesEl = document.getElementById('slides');
+      const slides = Array.from(slidesEl.children);
+      const dotsEl = document.getElementById('dots');
+      let idx = 0;
+
+      function renderDots(){
+        slides.forEach((s,i)=>{
+          const d=document.createElement('div');d.className='dot';d.setAttribute('role','tab');d.addEventListener('click',()=>go(i));dotsEl.appendChild(d);
+        });
+        dotsEl.children[0].classList.add('active');
+      }
+      function go(i){idx=i;update();}
+      function update(){
+        slidesEl.style.transform = `translateX(-${idx*100}%)`;
+        Array.from(dotsEl.children).forEach((d,di)=>d.classList.toggle('active',di===idx));
+      }
+      renderDots();
+      setInterval(()=>{idx=(idx+1)%slides.length;update();},4500);
+    })();
+  </script>
+</body>
+</html>
